@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+.env.*
+forecast_env_py311/
+
+# OS
+.DS_Store
+
+# Data (keep only fake/sample)
+data/raw/

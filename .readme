@@ -1,0 +1,38 @@
+# Revenue Forecasting by Channel & Product Category
+
+This project builds a scalable revenue forecasting framework to support merchandise planning and inventory decision-making.
+
+## Overview
+Revenue is modeled at the channel × product category level using:
+- Linear Regression (trend-based baseline)
+- Holt-Winters Triple Exponential Smoothing (trend + seasonality)
+
+The goal is to compare model performance across segments and evaluate when seasonality-aware models outperform trend-only approaches.
+
+## Data
+- Monthly revenue aggregated by channel and product category
+- Time-indexed to ensure consistent forecasting windows
+- Data shown in this repository is **synthetic** and used for demonstration purposes only
+
+## Models
+- **Linear Regression**
+  - Captures long-term directional trends
+  - Used as a planning baseline
+- **Holt-Winters**
+  - Models trend and monthly seasonality
+  - Better suited for cyclical demand patterns
+
+## Outputs
+- Segment-level forecasts
+- Actual vs forecast comparisons
+- Accuracy metrics (MAPE, error analysis)
+
+## Tools
+- Python
+- Pandas, NumPy
+- scikit-learn
+- statsmodels
+- Jupyter Notebook
+
+## Notes
+This project reflects a real-world forecasting workflow used in retail and apparel planning contexts.
